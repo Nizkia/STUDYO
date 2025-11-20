@@ -1,0 +1,96 @@
+:root {
+  --primary: #eaa636;
+  --secondary: #545454;
+  --light: #fdf5eb;
+  --dark: #1e1916;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+  background-color: #f4f4f4;
+}
+
+header {
+  background-color: #333;
+  color: white;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+}
+
+nav {
+  display: flex;
+  list-style-type: none;
+}
+
+nav a {
+  text-decoration: none;
+  color: white;
+  margin: 0 15px;
+}
+
+#navbar1 {
+  background-color: #3e2e1f;
+}
+
+.search-bar {
+  margin: 20px;
+  padding: 10px;
+}
+
+section {
+  padding: 20px;
+}
+
+footer {
+  background-color: #333;
+  color: white;
+  text-align: center;
+  padding: 10px;
+  position: fixed;
+  bottom: 0;
+  width: 100%;
+}
+
+.footerlinks {
+  color: #ffffff;
+  text-decoration: none !important;
+}
+
+.footerlinks:hover {
+  color: #ffd800;
+}
+
+#footer1 {
+  background: #f2a82e;
+}
+
+#footer2 {
+  background: #eaa636;
+}
+
+.popup {
+  display: none;
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  border: 1px solid #ccc;
+  padding: 20px;
+  background-color: white;
+  z-index: 1000;
+}
+
+.popup-content {
+  text-align: center;
+}
+
+.close {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  font-size: 20px;
+  cursor: pointer;
+}
